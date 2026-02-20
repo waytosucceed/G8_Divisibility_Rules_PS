@@ -1,0 +1,260 @@
+{
+  "heading": "G8Divisibility Rules",
+  "topics": [
+    {
+        "heading": "Divisibility Rules",
+        "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Olivia and Noah are checking whether 92,124 is divisible by 4.<div style='display:flex;font-size:1.8rem'><div style='width:48%;'>Olivia’s Solution:<br>She checks only the last two digits:24<br>24 ÷ 4 = 6<br>So she says the number is divisible by 4.</div><div style='width:48%;'>Noah’s Solution:<br>He adds all digits:<br>9 + 2 + 1 + 2 + 4 = 18<br>18 is not divisible by 4.<br>So he says it is not divisible by 4.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Olivia" },
+      { "text": "Noah" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Sophia and Lucas are checking whether 256,728 is divisible by 8.<div style='display:flex;font-size:1.8rem'><div style='width:48%;'>Sophia’s Solution:<br>She checks the last two digits: 28<br>28 ÷ 8 is not a whole number.<br>So she says the number is not divisible by 8.</div><div style='width:48%;'>Lucas’s Solution:<br>He checks the last three digits: 728<br>728 ÷ 8 = 91<br>So the number is divisible by 8.</div></div>Who used the correct rule?"
+    ],
+    "options": [
+      { "text": "Sophia" },
+      { "text": "Lucas" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Maya and Daniel are checking whether 63,514 is divisible by 11.<div style='display:flex;font-size:1.8rem'><div style='width:48%;'>Maya’s Solution:<br>She adds all digits:<br>6 + 3 + 5 + 1 + 4 = 19<br>She says:<br>“19 is not divisible by 11, so the number is not divisible by 11.”</div><div style='width:48%;'>Daniel’s Solution:<br>Odd place digits: 6 + 5 + 4 = 15<br>Even place digits: 3 + 1 = 4<br>Difference = 15 − 4 = 11<br>Since 11 is divisible by 11,<br>63,514 is divisible by 11.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Daniel" },
+      { "text": "Maya" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Neha and Arjun are checking whether 3,276 is divisible by 13.<div style='display:flex;font-size:1.8rem'><div style='width:48%;'>Neha’s Solution: 3,276<br>Group from right: 3 | 276<br>Now find the difference: 276 − 3 = 273<br>Since 273 ÷ 13 = 21  a whole number, <br>So, 3,276 is divisible by 13.</div><div style='width:48%;'>Arjun’s Solution:<br>Digits: 3 2 7 6<br>Odd places: 3 + 7 = 10<br>Even places: 2 + 6 = 8<br>Difference = 10 − 8 = 2<br>Since 2 is not divisible by 13, he says 3,276 is not divisible by 13.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Neha" },
+      { "text": "Arjun" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Ryan and Zara are checking whether 67,548 is divisible by 13.<div style='display:flex;font-size:1.8rem'><div style='width:48%;'>Ryan’s Solution:<br>Step 1: Last digit = 8 ,&nbsp;&nbsp; 8 × 4 = 32 ,&nbsp;&nbsp; 6754 + 32 = 6786<br>Step 2: Last digit = 6 ,&nbsp;&nbsp; 6 × 4 = 24 ,&nbsp;&nbsp; 678 + 24 = 702<br>Step 3: Last digit = 2  ,&nbsp;&nbsp; 2 × 4 = 8  ,&nbsp;&nbsp; 70 + 8 = 78<br>He stops here and says: “78 is not 13, so 67,548 is not divisible by 13.”</div><div style='width:48%;'>Zara’s Solution:<br>She follows the same steps as Ryan and continues:<br>78 ÷ 13 = 6 (a whole number)<br>So 67,548 is divisible by 13.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Ryan" },
+      { "text": "Zara" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "96,348 can be divided into groups of 12."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "56,784 is divisible by 7."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following numbers is not divisible by 7?"
+    ],
+    "options": [
+      { "text": "48,132" },
+      { "text": "72,548" },
+      { "text": "63,714" },
+      { "text": "85,422" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following numbers is divisible by 4?"
+    ],
+    "options": [
+      { "text": "58,219" },
+      { "text": "74,652" },
+      { "text": "91,437" },
+      { "text": "63,581" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which number can be shared equally into 6 groups?"
+    ],
+    "options": [
+      { "text": "87,215" },
+      { "text": "94,368" },
+      { "text": "73,429" },
+      { "text": "65,137" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Choose the smallest digit to complete the number so it is divisible by 5:<br>71,64__"
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "4" },
+      { "text": "1" },
+      { "text": "0" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Is the number 2848 divisible by 11?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Only when added with 2" },
+      { "text": "Only when multiplied by 2" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Which number is not divisible by 13?"
+    ],
+    "options": [
+      { "text": "780" },
+      { "text": "520" },
+      { "text": "495" },
+      { "text": "858" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Which number can be shared equally among 13 groups?"
+    ],
+    "options": [
+      { "text": "48,906" },
+      { "text": "93,847" },
+      { "text": "57,122" },
+      { "text": "All of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which number is divisible by 8?"
+    ],
+    "options": [
+      { "text": "176,432" },
+      { "text": "195,714" },
+      { "text": "183,526" },
+      { "text": "142,819" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "The number 5_8,427 is divisible by 3.<br> Which digit can replace _?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "0" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "The number 92,1_8 is divisible by 4. <br>Which digit can replace _?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "5" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "What digit should replace the blank to make __3,169 divisible by 3?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "6" },
+      { "text": "9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "The number 7_6,418 is divisible by 11.<br> Which digit can replace _?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "6" },
+      { "text": "8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "The number 6_3,429 is divisible by 9.<br> Which digit can replace _?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "3" },
+      { "text": "6" },
+      { "text": "9" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+      }
+  ]
+}
